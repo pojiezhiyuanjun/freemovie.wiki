@@ -1,5 +1,5 @@
 <h1>
-	在线电影网站 20210910更新
+	在线电影网站 20210914更新
 </h1>
 <h1>
 片库,<a href="https://m.mypianku.net/" target="_blank">https://m.mypianku.net/</a>&nbsp;
@@ -12,6 +12,9 @@ APP影院,<a href="https://app.movie" target="_blank">https://app.movie</a>&nbsp
 </h1>
 <h1>
 	4K屋,<a href="http://www.kkkkwu.com" target="_blank">http://www.kkkkwu.com</a>
+</h1>
+<h1>
+	奈飞星影视,<a href="https://nfxhd.com/" target="_blank">https://nfxhd.com/</a>
 </h1>
 <h1>
 	奈飞中文电影站,<a href="https://yanetflix.com" target="_blank">https://yanetflix.com</a>
